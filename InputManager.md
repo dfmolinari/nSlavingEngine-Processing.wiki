@@ -1,6 +1,8 @@
 ### What is it?
 The input manager will handle user Input, it is mainly used to setup custom input locally.
 
+To import the InputManager into your project use `import nse.input.*`
+
 ***WARNING: WHEN USING THE INPUTMANAGER IN A CLASS, MAKE SURE THE CLASS IS DECLARED AS PUBLIC***
 #### Method List
 1. Constructor - `InputManager(PApplet myApplet, Object myParent)`
