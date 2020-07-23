@@ -12,4 +12,6 @@ Containing you will find a guide on how to properly use the library.
 * **[InputManager](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/InputManager)**
 * **[UI Manager](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/UI-(User-Interface)-Manager)**
   * **[NSEButton](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/NSEButton)**
+    * **[ButtonType](http://github.com/dfmolinari/nSlavingEngine-Processing/wiki/ButtonType)**
   * **[NSEBox](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/NSEBox)**
+    * **[BoxType](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/BoxType)**
