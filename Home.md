@@ -2,10 +2,14 @@ Welcome to the nSlavingEngine library for processing.
 
 Containing you will find a guide on how to properly use the library.
 
-### Navigation table
+**Navigation**
+---
 
 * **[Home](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/Home)**
 * **[Level Manager](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/Level-Manager)**
   * **[LevelBlueprint](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/LevelBlueprint)**
   * **[LevelHandler](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/LevelHandler)**
 * **[InputManager](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/InputManager)**
+* **[UI Manager](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/UI-(User-Interface)-Manager)**
+  * **[NSEButton](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/NSEButton)**
+  * **[NSEBox](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/NSEBox)**
