@@ -3,5 +3,5 @@ The Level Manager will handle everything regarding levels, their loading and the
 To import the level manager into your project use `import nse.levels.*`.
 
 More on the Level Manager:
-  * [LevelBlueprint]
+  * [LevelBlueprint] (https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/LevelBlueprint)
   * [LevelHandler]
