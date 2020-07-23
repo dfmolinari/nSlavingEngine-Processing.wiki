@@ -6,3 +6,6 @@
   * **[LevelBlueprint](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/LevelBlueprint)**
   * **[LevelHandler](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/LevelHandler)**
 * **[InputManager](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/InputManager)**
+* **[UI Manager](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/UI-(User-Interface)-Manager)**
+  * **[NSEButton](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/NSEButton)**
+  * **[NSEBox](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/NSEBox)**
