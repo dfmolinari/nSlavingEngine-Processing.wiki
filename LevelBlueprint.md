@@ -4,12 +4,12 @@ A LevelBlueprint contains all the necessary information to create and edit a lev
 
 ### Method list
 
-1. Constructor - `LevelBlueprint(int id, String name, Object myParent)`
+1. Constructor - `LevelBlueprint(int id, String name, PApplet myApplet, Object myParent)`
   * Will create a level with the specified ID and name if it doesn't already exist, if it does it will result in an error.
   * The "myParent" parameter will represent the parent class, usually filled with the `this` keyword.
   * Example usage:
 ```
-LevelBlueprint b = new LevelBlueprint(0, "mainMenu", this);
+LevelBlueprint b = new LevelBlueprint(0, "mainMenu", appRef, this);
 ```
 ### Customizing a LevelBlueprint's content
 A level blueprint's content can be customized by creating methods with the following format `levelName+Start` & `levleName+Update`.
