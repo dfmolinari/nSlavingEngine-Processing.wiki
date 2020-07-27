@@ -4,7 +4,7 @@ A BoxCollider2D is a non-rotatable rectangle collider.
 
 ### Triggers
 
-If you don't know what triggers are, they are colliders that don't stop your movement and execute an event when entering/staying/exing it.
+If you don't know what triggers are, they are colliders that don't stop your movement and execute an event when entering/staying/exing it. To customize a trigger's events [click here](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/BoxCollider2D#customizing-a-colliders-trigger-events)
 
 ### Method list
 1. Constructor `BoxCollider2D(PVector position, PVector size, boolean isTrigger, Object myParent)`
