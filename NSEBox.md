@@ -1,8 +1,8 @@
 ### What is it?
 
-An NSEButton represents an interactable UI Button.
+An NSEBox represents a UI TextBox.
 
-**Note: creating a button requires a *[ButtonType](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/ButtonType)***
+**Note: creating a box requires a *[BoxType](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/BoxType)***
 
 ### Method List
 
