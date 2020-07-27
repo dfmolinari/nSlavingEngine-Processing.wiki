@@ -9,4 +9,4 @@ To import collisions use `import nse.collisions.*`
 The collision detection system revolves around Quadtrees, if you don't know what they are you could simply say it's a way of reducing the amount of calculations each frame lowering to only the ones that can collide with each other instead of every existing collider.
 
 More on Collision Detection:
-  * [BoxCollider2D](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/BoxCollider2D)
+  * **[BoxCollider2D](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/BoxCollider2D)**
