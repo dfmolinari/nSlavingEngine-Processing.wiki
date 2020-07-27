@@ -11,7 +11,7 @@ An NSEButton represents an interactable UI Button.
   * The "myApplet" parameter will represent the main app, filling it with a PApplet instance is recommended.
   * Example usage:
 ```
-NSEButton b = new NSEButton(width/2,height/2,300,100,ButtonType.Default,"Play",color(255),color(0),null,50,null,this);
+NSEButton b = new NSEButton(new PVector(width/2,height/2),new PVector(300,100),ButtonType.Default,"Play",color(255),color(0),null,50,null,this);
 ```
 
 2. Constructor - `NSEButton(float x, float y, float w, float h, ButtonType type, String label, int baseColor, int textColor, PImage img, float fontSize, PFont font, PApplet main)`
