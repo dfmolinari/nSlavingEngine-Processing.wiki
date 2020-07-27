@@ -54,3 +54,23 @@ if(LevelHandler.getCurrentLevelID().equalsIgnoreCase("mainMenu"))
     //code...
 }
 ```
+***WARNING: BE CAREFUL WHEN USING THE FOLLOWING 2 METHODS, USE THEM ONLY WHEN CHANGING SCENE TO MAKE SURE YOU DON'T CALCULATE UNNECESSARY COLLISIONS***
+7. Adding a collider to calculate - `LevelHandler.addCollider(BoxCollider2D)`
+  * Adds a collider to the list necessary to calculate collisions.
+  * ***WARNING: THIS GETS DONE AUTOMATICALLY WHEN CREATING A COLLIDER, DO NOT USE UNLESS YOU HAVE REMOVED THAT COLLIDER***
+```
+//imagine having a BoxCollider2D called "box"
+LevelHandler.addCollider(box);
+```
+8. Removing a collider from the calculation - `LevelHandler.removeCollider(BoxCollider2D)`
+  * Removes a collider from the list and will not get count for collision detection.
+```
+//imagine having a BoxCollider2D called "box"
+LevelHandler.removeCollider(box);
+```
+9. Calculates the collision between every existing collider - `LevelHandler.calculateQuadtree()`
+  * Checks the list of every existing collider(not removed from you) and calculates collisions
+  * Tip: place it after moving your objects and, before displaying them, make sure you reposition them based on the collider's location, visit [Collision Detection](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/Collision-Detection) to see how
+```
+LevelHandler.calculateQuadtree();
+```
