@@ -116,3 +116,30 @@ box.setPushable(true);
 if(box.isPushable())
   println("box can be pushed");
 ```
+
+### Customizing a collider's trigger events
+
+A collider's on trigger events can be customized by creating methods with the following format `label+OnTrigger+Status`, where "status" can be `Enter,Stay,Exit`.
+
+Be careful with trigger naming, for example you might have different triggers in your game with the label `levelSwap`, this is going to mean that every trigger with that label will point to that method. Easy fixes for that could be checking in which level the user is located into by using the **[LevelHandler](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/LevelHandler)** and make the trigger work accordingly.
+
+***WARNING: METHODS NAME ARE KEY SENSITIVE, MISTYPING A LEVEL NAME WILL RESULT IN THE ENGINE NOT FINDING THE METHOD AND RESULT IN AN ERROR***
+
+```
+//customizing the events for the "testTrigger" collider
+void testTriggerOnTriggerEnter()
+{
+    println("Entering trigger...");
+}
+
+void testTriggerOnTriggerStay()
+{
+  //imagine having a Player class with an health stat
+  p.heal(0.5f);
+}
+
+void testTriggerOnTriggerExit()
+{
+  println("Exiting trigger...");
+}
+```
