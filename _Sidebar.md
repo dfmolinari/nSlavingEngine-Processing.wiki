@@ -11,3 +11,5 @@
     * **[ButtonType](http://github.com/dfmolinari/nSlavingEngine-Processing/wiki/ButtonType)**
   * **[NSEBox](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/NSEBox)**
     * **[BoxType](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/BoxType)**
+* **[Collision Detection](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/Collision-Detection)**
+  * **[BoxCollider2D](https://github.com/dfmolinari/nSlavingEngine-Processing/wiki/BoxCollider2D)**
