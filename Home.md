@@ -1,4 +1,4 @@
-Welcome to the nSlavingGames - Game Engine library for processing.
+Welcome to the nSlavinGames - Game Engine library for processing.
 
 **Navigation**
 ---
