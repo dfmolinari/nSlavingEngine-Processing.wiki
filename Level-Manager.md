@@ -1,3 +1,5 @@
+### What is it?
+
 The Level Manager will handle everything regarding levels, their loading and their looks.
 
 To import the Level Manager into your project use `import nse.levels.*`.
